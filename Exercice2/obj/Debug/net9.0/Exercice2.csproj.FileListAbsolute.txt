@@ -1,0 +1,14 @@
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\obj\Debug\net9.0\Exercice2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\obj\Debug\net9.0\Exercice2.AssemblyInfoInputs.cache
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\obj\Debug\net9.0\Exercice2.AssemblyInfo.cs
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\obj\Debug\net9.0\Exercice2.csproj.CoreCompileInputs.cache
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\bin\Debug\net9.0\Exercice2.exe
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\bin\Debug\net9.0\Exercice2.deps.json
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\bin\Debug\net9.0\Exercice2.runtimeconfig.json
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\bin\Debug\net9.0\Exercice2.dll
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\bin\Debug\net9.0\Exercice2.pdb
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\obj\Debug\net9.0\Exercice2.dll
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\obj\Debug\net9.0\refint\Exercice2.dll
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\obj\Debug\net9.0\Exercice2.pdb
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\obj\Debug\net9.0\Exercice2.genruntimeconfig.cache
+D:\Compl-ment-Application-AdianSaida\Exercice2\Exercice2\Exercice2\obj\Debug\net9.0\ref\Exercice2.dll
